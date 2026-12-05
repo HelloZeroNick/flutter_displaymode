@@ -1,6 +1,6 @@
 name: flutter_displaymode
-description: A Flutter plugin to set display mode (resolution, refresh rate) on Android platform. Allows to enable high refresh rate on supported devices.
-version: 0.7.0
+description: A Flutter plugin to set display mode (resolution, refresh rate) on Android platform and HarmonyOS. Allows to enable high refresh rate on supported devices.
+version: 0.7.1
 homepage: https://github.com/ajinasokan/flutter_displaymode
 
 environment:
@@ -17,3 +17,8 @@ flutter:
       android:
         package: com.ajinasokan.flutterdisplaymode
         pluginClass: DisplayModePlugin
+      # 鸿蒙：纯 FFI 实现（ohos/src/main/cpp/display_mode.c），
+      # 由 hvigor 编译为 libdisplay_mode.so 并合并进 HAP。
+      # 注意这里不声明 pluginClass —— 不需要任何 ArkTS 代码。
+      ohos:
+        ffiPlugin: true

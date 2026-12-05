@@ -1,0 +1,22 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+    // hvigor 调起 CMake 构建 libdisplay_mode.so（OH_NativeVSync 帧率请求泵），
+    // 产物打进 HAR 后合并到依赖 HAP 的 libs/<abi>/，Dart 侧用
+    // DynamicLibrary.open('libdisplay_mode.so') 直接加载。
+    "externalNativeOptions": {
+      "path": "./src/main/cpp/CMakeLists.txt",
+      "arguments": "",
+      "cppFlags": "",
+      "abiFilters": [
+        "arm64-v8a"
+      ]
+    }
+  },
+  "targets": [
+    {
+      "name": "default",
+      "runtimeOS": "HarmonyOS"
+    }
+  ]
+}

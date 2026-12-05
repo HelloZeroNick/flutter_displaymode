@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "flutter_displaymode",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "phone",
+      "tablet",
+      "2in1"
+    ]
+  }
+}

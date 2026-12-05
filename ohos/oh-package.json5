@@ -1,0 +1,8 @@
+{
+  "name": "flutter_displaymode",
+  "version": "0.7.1",
+  "description": "HarmonyOS FFI half of flutter_displaymode: keeps an OH_NativeVSync connection alive to request a display refresh rate.",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
